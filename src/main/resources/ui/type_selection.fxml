@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="main.java.controller.TypeController"
+      alignment="CENTER"
+      spacing="20"
+      prefWidth="1200"
+      prefHeight="700"
+      stylesheets="@../styles/ranger.css">
+
+    <padding>
+        <Insets top="40" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <!-- CARD (Matches Main Screen Style) -->
+    <VBox spacing="25"
+          alignment="TOP_CENTER"
+          prefWidth="640"
+          prefHeight="640"
+          styleClass="card">
+
+        <!-- STATE Name -->
+        <Label fx:id="stateLabel"
+               text="STATE"
+               styleClass="title-label"/>
+
+        <Label text="What would you like to explore?"
+               styleClass="subtitle-label"/>
+
+        <!-- BUTTON ROW (Animals + Plants) -->
+        <HBox spacing="40" alignment="CENTER">
+
+            <!-- Animal Button with Icon -->
+            <VBox alignment="CENTER" spacing="10">
+
+                <ImageView fitWidth="140" fitHeight="140" preserveRatio="true">
+                    <image>
+                        <Image url="@../images/animals_icon.png"/>
+                    </image>
+                </ImageView>
+
+                <Button text="Animals"
+                        onAction="#showAnimals"
+                        styleClass="action-green"
+                        prefWidth="140"/>
+            </VBox>
+
+            <!-- Plant Button with Icon -->
+            <VBox alignment="CENTER" spacing="10">
+
+                <ImageView fitWidth="140" fitHeight="140" preserveRatio="true">
+                    <image>
+                        <Image url="@../images/plants_icon.png"/>
+                    </image>
+                </ImageView>
+
+                <Button text="Plants"
+                        onAction="#showPlants"
+                        styleClass="action-blue"
+                        prefWidth="140"/>
+            </VBox>
+
+        </HBox>
+
+        <!-- Back Button -->
+        <Button text="Back"
+                onAction="#goBack"
+                styleClass="back-button"
+                prefWidth="150"/>
+
+    </VBox>
+
+</VBox>

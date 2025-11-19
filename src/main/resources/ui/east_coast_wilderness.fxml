@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.image.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="main.java.controller.ECWController"
+            prefWidth="1200" prefHeight="700"
+            stylesheets="@../styles/ranger.css">
+
+    <!-- LEFT SIDE: MAP PANEL -->
+    <left>
+        <VBox alignment="CENTER"
+              spacing="20"
+              prefWidth="480"
+              prefHeight="640"
+              VBox.vgrow="ALWAYS"
+              BorderPane.alignment="CENTER"
+              styleClass="map-container">
+
+            <ImageView fitWidth="440"
+                       preserveRatio="true"
+                       styleClass="map-image">
+                <image>
+                    <Image url="@../images/east_coast.png"/>
+                </image>
+            </ImageView>
+
+        </VBox>
+    </left>
+
+    <!-- RIGHT SIDE: CONTENT PANEL -->
+    <center>
+        <VBox alignment="TOP_CENTER"
+              spacing="20"
+              prefHeight="640"
+              VBox.vgrow="ALWAYS">
+
+            <!-- CARD -->
+            <VBox spacing="25"
+                  alignment="TOP_LEFT"
+                  styleClass="card"
+                  prefHeight="640"
+                  prefWidth="600">
+
+                <padding>
+                    <Insets top="30" right="40" bottom="30" left="40"/>
+                </padding>
+
+                <!-- TITLE -->
+                <Label text="East Coast Wilderness"
+                       styleClass="title-label"/>
+
+                <Label text="Explore endangered, threatened, and notable wildlife across the U.S. East Coast."
+                       wrapText="true"
+                       styleClass="subtitle-label"/>
+
+                <Label text="Select your state to begin:"
+                       styleClass="section-label"/>
+
+                <!-- TWO-COLUMN STATE GRID -->
+                <GridPane hgap="20" vgap="18" styleClass="state-grid">
+
+                    <Button text="Maine" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                    <Button text="New Hampshire" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+                    <Button text="Massachusetts" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                    <Button text="Rhode Island" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+                    <Button text="Connecticut" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                    <Button text="New York" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+                    <Button text="New Jersey" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                    <Button text="Delaware" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+
+                    <Button text="Maryland" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+                    <Button text="Virginia" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+
+                    <Button text="North Carolina" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+                    <Button text="South Carolina" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+
+                    <Button text="Georgia" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="0" GridPane.rowIndex="6"/>
+                    <Button text="Florida" onAction="#stateClicked" styleClass="state-button" GridPane.columnIndex="1" GridPane.rowIndex="6"/>
+
+                </GridPane>
+
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>

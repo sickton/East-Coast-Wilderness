@@ -1,0 +1,210 @@
+/* === National Park Color Palette === */
+:root {
+    -forest: #2F4F3E;
+    -forest-dark: #23382B;
+    -forest-light: #3F6B52;
+
+    -sand: #E9D9B3;
+    -sand-dark: #D2C29A;
+
+    -accent: #C17F4B; /* ranger badge color */
+    -accent-dark: #A0693E;
+}
+
+/* === Background === */
+.map-container {
+    -fx-background-color: linear-gradient(to bottom, #eaf4e6, #dcebd9);
+}
+
+.map-image {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 15, 0.2, 0, 4);
+}
+
+/* === Content Card === */
+.card {
+    -fx-background-color: -sand;
+    -fx-padding: 30;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 20, 0.2, 0, 4);
+}
+
+/* === Titles === */
+.title-label {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -forest-dark;
+}
+
+.subtitle-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: -forest;
+}
+
+.section-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -forest-dark;
+}
+
+/* === ScrollPane === */
+.scroll-card {
+    -fx-background-color: transparent;
+}
+
+.state-list {
+    -fx-padding: 10;
+}
+
+/* === State Buttons === */
+.state-button {
+    -fx-background-color: -forest-light;
+    -fx-text-fill: white;
+    -fx-padding: 10 16;
+    -fx-background-radius: 10;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 8, 0.15, 0, 2);
+    -fx-cursor: hand;
+}
+
+.state-button:hover {
+    -fx-background-color: -forest;
+}
+
+.state-button:pressed {
+    -fx-background-color: -forest-dark;
+}
+
+/* === Scrollbar === */
+.scroll-card .scroll-bar:vertical {
+    -fx-padding: 5;
+}
+
+.scroll-card .thumb {
+    -fx-background-color: -forest-light;
+    -fx-background-radius: 8;
+}
+
+/* === Action Buttons === */
+.action-green {
+    -fx-background-color: #3F6B52;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-padding: 12 28;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.20), 10, 0.2, 0, 2);
+}
+
+.action-green:hover {
+    -fx-background-color: #2F4F3E;
+}
+
+.action-blue {
+    -fx-background-color: #285DA8;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-padding: 12 28;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.20), 10, 0.2, 0, 2);
+}
+
+.action-blue:hover {
+    -fx-background-color: #1E4A85;
+}
+
+/* === Back Button === */
+.back-button {
+    -fx-background-color: #D2C29A;
+    -fx-text-fill: #4D4D4D;
+    -fx-font-size: 14px;
+    -fx-padding: 8 22;
+    -fx-background-radius: 8;
+}
+
+.back-button:hover {
+    -fx-background-color: #C7B893;
+}
+
+.map-container {
+    -fx-background-color: linear-gradient(to bottom, #e2d5aa, #d6c895);
+    -fx-padding: 12;
+    -fx-background-radius: 12;
+    -fx-border-color: #2F3E33;
+    -fx-border-width: 3;
+    -fx-border-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0.2, 0, 4);
+}
+
+.card {
+    -fx-background-color: #d9c89a; /* darker sand */
+    -fx-padding: 30;
+    -fx-background-radius: 16;
+    -fx-border-color: #3F4F40; /* dark ranger green */
+    -fx-border-width: 3;
+    -fx-border-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 25, 0.25, 0, 5);
+}
+
+.title-label {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B3A2B; /* slightly darker forest */
+}
+
+.subtitle-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #3f4f3f;
+}
+
+.section-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f3f30;
+}
+
+.state-button {
+    -fx-background-color: #335942; /* deeper forest */
+    -fx-text-fill: white;
+    -fx-padding: 10 18;
+    -fx-background-radius: 10;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 12, 0.25, 0, 2);
+}
+
+.state-button:hover {
+    -fx-background-color: #294a38;
+}
+
+.map-image {
+    -fx-border-color: #2F3E33;
+    -fx-border-width: 2;
+    -fx-border-radius: 6;
+}
+
+.specimen-card {
+    -fx-background-color: #f5e9cc;
+    -fx-padding: 12;
+    -fx-background-radius: 10;
+    -fx-border-color: #4a5b4d;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 10;
+}
+
+.specimen-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f3e33;
+}
+
+.specimen-location {
+    -fx-font-size: 13px;
+    -fx-text-fill: #46614b;
+}
+
+.specimen-status {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}

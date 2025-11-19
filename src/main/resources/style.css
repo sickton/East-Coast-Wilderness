@@ -1,0 +1,12 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f0fff4;
+}
+
+.button {
+    -fx-cursor: hand;
+}
+
+.label {
+    -fx-padding: 5;
+}
